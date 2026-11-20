@@ -1,5 +1,5 @@
 
-# Order Flow Analysis (Python + MySQL Project)
+# RETAIL DEMAND TREND ANALYSIS (Python + MySQL Project)
 
 ## Overview
 
